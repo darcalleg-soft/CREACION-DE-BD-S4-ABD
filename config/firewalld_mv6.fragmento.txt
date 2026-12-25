@@ -1,0 +1,4 @@
+# MV6 · firewalld, zona public. Cassandra 9042 solo desde MV1 y el anfitrión. Sin secretos.
+sudo firewall-cmd --permanent --zone=public --add-rich-rule='rule family="ipv4" source address="192.168.100.10" port port="9042" protocol="tcp" accept'
+sudo firewall-cmd --permanent --zone=public --add-rich-rule='rule family="ipv4" source address="192.168.56.1" port port="9042" protocol="tcp" accept'
+sudo firewall-cmd --reload

@@ -1,0 +1,12 @@
+# Secretos: nunca se suben
+.env
+*.env
+.pgpass
+*.cred
+credentials
+cqlshrc
+*.pfx
+*.key
+# Respaldos y salidas pesadas
+*.bak
+*.trn
