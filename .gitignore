@@ -10,3 +10,4 @@ cqlshrc
 # Respaldos y salidas pesadas
 *.bak
 *.trn
+evidencia_*.txt
